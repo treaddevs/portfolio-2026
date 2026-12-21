@@ -195,7 +195,7 @@
 
 .section-video {
   border-radius: 15px;
-  width: 100%;
+  width: 75%;
   margin: 0 auto;
   filter: drop-shadow(0 4px 20px rgba(30, 30, 30, 0.3));
 }
