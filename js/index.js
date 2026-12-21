@@ -13,7 +13,7 @@ function updateTime() {
         timeZone: "America/New_York"
     }).format(now);
 
-    document.getElementById("current-time").textContent = 
+    document.getElementById("current-time").textContent =
         `${time} ET`
 }
 
@@ -40,6 +40,7 @@ updateArrow();
 updatePenTool();
 updateUXEngineer();
 updateNavimentalLogo();
+updatePortlandMaineLogo();
 
 lightDarkMode.addEventListener("click", toggleTheme);
 
@@ -57,6 +58,7 @@ function toggleTheme() {
     updatePenTool();
     updateUXEngineer();
     updateNavimentalLogo();
+    updatePortlandMaineLogo();
 }
 
 function updateHeaderBackground() {
@@ -124,6 +126,17 @@ function updateNavimentalLogo() {
     });
 }
 
+function updatePortlandMaineLogo() {
+    const logos = document.querySelectorAll('.portland-maine-logo');
+    const newSrc = isDarkMode
+        ? '/images/portland-maine-logo-white.webp'
+        : '/images/portland-maine-logo.webp';
+
+    logos.forEach(logo => {
+        logo.src = newSrc;
+    });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
     const headshot = document.querySelector(".headshot-img");
     if (!headshot) return;
@@ -141,7 +154,7 @@ document.addEventListener("DOMContentLoaded", () => {
         setTimeout(() => {
             img.style.opacity = "1";
         }, 400);
-        
+
         wipe.addEventListener(
             "animationend",
             () => {
@@ -205,22 +218,22 @@ window.addEventListener("resize", () => {
 const toast = document.querySelector("#toast");
 
 function showToast(message) {
-  toast.textContent = message;
-  toast.classList.add("show");
+    toast.textContent = message;
+    toast.classList.add("show");
 
-  setTimeout(() => {
-    toast.classList.remove("show");
-  }, 1500);
+    setTimeout(() => {
+        toast.classList.remove("show");
+    }, 1500);
 }
 
 async function handleCopy(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-    showToast("Email copied!");
-  } catch (err) {
-    console.error("Copy failed", err);
-    showToast("Failed to copy");
-  }
+    try {
+        await navigator.clipboard.writeText(text);
+        showToast("Email copied!");
+    } catch (err) {
+        console.error("Copy failed", err);
+        showToast("Failed to copy");
+    }
 }
 
 document.addEventListener("click", (e) => {

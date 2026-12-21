@@ -5,7 +5,7 @@ export const pages = {
         heroBackgroundColor: "linear-gradient(to bottom, #BFBBAF, #CE9A00)",
         backgroundColor: "#CE9A00",
         heroDesc: "I led research and designed end-to-end<br>workflows for an AI-powered meal planning experience.",
-        role: "Product Designer",        
+        role: "Product Designer",
         context: "Class Project: AI for HCI",
         timeline: "January – April 2026",
         logo: "/images/pocketchef-logo.webp",
@@ -24,6 +24,11 @@ export const pages = {
             {
                 heading: "Problem",
                 text: `Users often rely on fragmented tools like search engines, social media, screenshots, and printed recipes to discover, save, and manage meals. This creates disorganized workflows, inconsistent planning habits, and friction throughout the cooking process. PocketChef explored how AI-assisted workflows could unify recipe discovery, meal planning, grocery management, and cooking into a more streamlined and personalized experience.`,
+            },
+            {
+                type: "image",
+                src: "/images/pocketchef-storyboard.webp",
+                alt: "Storyboard of a user struggling to find recipes, plan meals, and cook efficiently"
             },
             {
                 heading: "User Journey",
@@ -168,12 +173,12 @@ export const pages = {
             },
             {
                 heading: "Design Considerations",
-                text: "Because journal entries were fragmented across multiple inputs, parents and caregivers could struggle to identify meaningful emotional or behavioral patterns over time. The dashboard needed clearer information hierarchy, trend visualization, and a more approachable way to surface insights." 
+                text: "Because journal entries were fragmented across multiple inputs, parents and caregivers could struggle to identify meaningful emotional or behavioral patterns over time. The dashboard needed clearer information hierarchy, trend visualization, and a more approachable way to surface insights."
             },
             {
                 type: "image",
-                src: "/images/dashboard-wireframe.webp",
-                alt: "Data dashboard wireframe"
+                src: "/images/navi-dashboard-features.webp",
+                alt: "Navimental dashboard features including mood meter, sleep and mood trends, and mood drivers"
             },
             {
                 heading: "Competitive Audit",
@@ -277,7 +282,7 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/chatbot-poster.webp",
+                src: "/images/chatbot.gif",
                 alt: "Image of full chatbot robot logo with chat bubbles next to the chatbot user interface displayed on an iPhone screen"
             },
             {
@@ -327,7 +332,7 @@ export const pages = {
             }
         ]
     },
-        esol: {
+    esol: {
         tabImg: "/svg/tab.svg",
         title: "Communication<br>App for Language Educators",
         heroBackgroundColor: "linear-gradient(to bottom, #30A5B6, #017579)",
@@ -526,8 +531,8 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/home-energy-monitor.webp",
-                alt: "Home energy monitor device"
+                src: "/images/solana-user.webp",
+                alt: "User interacting with the dashboard on a tablet device"
             },
             {
                 heading: "Design Approach",
@@ -539,8 +544,8 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/dashboard-wireframe.webp",
-                alt: "Data dashboard wireframe"
+                src: "/images/solana-components.webp",
+                alt: "Image of home solar array and dashboard components including power generation, current state, temperature, weather conditions, power, yield daily, and energy metering"
             },
             {
                 heading: "System Control & Overview",

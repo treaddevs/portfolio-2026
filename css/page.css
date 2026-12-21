@@ -28,7 +28,9 @@
   transform: rotateX(90deg);
   transform-origin: top;
   opacity: 0;
-  transition: transform 1.5s ease, opacity 1.5s ease;
+  transition:
+    transform 1.5s ease,
+    opacity 1.5s ease;
 }
 
 .page-tab.show {
@@ -40,7 +42,9 @@
 .page-desc,
 .project-meta {
   opacity: 0;
-  transition: opacity 2.5s ease, transform 2.5s ease;
+  transition:
+    opacity 2.5s ease,
+    transform 2.5s ease;
 }
 
 .page-title.show {
@@ -71,13 +75,13 @@
 }
 
 .meta-label {
-  font-family: 'Urbanist';
+  font-family: "Urbanist";
   font-weight: 600;
   text-transform: uppercase;
 }
 
 .meta-value {
-  font-family: 'Urbanist';
+  font-family: "Urbanist";
   font-weight: 400;
   color: var(--font-color);
 }
@@ -88,7 +92,9 @@
   filter: drop-shadow(0 4px 20px rgba(30, 30, 30, 0.3));
   opacity: 0;
   transform: translateY(50px);
-  transition: opacity 1s ease, transform 1s ease;
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
 }
 
 .logo.show {
@@ -133,7 +139,7 @@
 }
 
 .page-title {
-  font-family: 'Urbanist';
+  font-family: "Urbanist";
   font-weight: 700;
   font-size: clamp(50px, 4vw, 100px);
   line-height: 1.05;
@@ -156,7 +162,9 @@
   border-radius: 6px;
   padding: 10px 50px;
   opacity: 0;
-  transition: opacity 3.5s ease, transform 3.5s ease;
+  transition:
+    opacity 3.5s ease,
+    transform 3.5s ease;
   cursor: pointer;
 }
 
@@ -164,7 +172,9 @@
   background-color: var(--font-color);
   border-color: var(--font-color);
   color: var(--bg-color);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 .back-btn {
@@ -172,7 +182,7 @@
   color: black;
   text-decoration: none;
   border: none;
-  background-color: #00c3ff;;
+  background-color: #00c3ff;
   transition: all 0.25s ease;
   border-radius: 6px;
   padding: 10px 50px;
@@ -204,11 +214,11 @@
 }
 
 .carousel-item img {
-    border-radius: 15px;
+  border-radius: 15px;
 }
 
 .section-heading {
-  font-family: 'Urbanist';
+  font-family: "Urbanist";
   font-weight: 600;
   font-size: 50px;
   width: 75%;
@@ -241,8 +251,8 @@
 .chatbot-btn {
   font-size: clamp(18px, 4vw, 24px);
   text-decoration: none;
-  color: white;
-  background-color: #E79003;
+  color: var(--font-color);
+  background-color: #feab26;
   border: none;
   border-radius: 6px;
   padding: 10px 25px;
@@ -264,7 +274,7 @@
 }
 
 .light-mode .section-text ol li:hover {
-    background-color: rgba(0, 0, 0, 0.2);
+  background-color: rgba(0, 0, 0, 0.2);
 }
 
 /* Botpress */
