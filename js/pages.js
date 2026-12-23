@@ -86,8 +86,9 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/pocketchef-components.webp",
-                alt: "Interactive Figma components used in the app's architecture"
+                src: "/images/pocketchef-ui-kit.gif",
+                alt: "PocketChef UI kit with reusable components including search bar, weekly meal plans, grocery list generation, nutrition information, and guided cooking step-through",
+                className: "pocketchef-ui-kit"
             },
             {
                 heading: `Onboarding & Discovery`,

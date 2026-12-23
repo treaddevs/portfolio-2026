@@ -133,11 +133,6 @@
   margin-top: 150px;
 }
 
-.page-section img,
-.page-section video {
-  margin-bottom: 1rem;
-}
-
 .page-title {
   font-family: "Urbanist";
   font-weight: 700;
@@ -204,6 +199,10 @@
   border-radius: 15px;
   width: 75%;
   filter: drop-shadow(0 4px 16px rgba(30, 30, 30, 0.3));
+}
+
+.pocketchef-ui-kit {
+  padding: 15px;
 }
 
 .carousel {

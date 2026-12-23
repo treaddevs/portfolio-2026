@@ -2,9 +2,9 @@ import { pages } from "./pages.js";
 
 document.addEventListener("DOMContentLoaded", () => {
     const pageKey =
-        new URLSearchParams(window.location.search).get("project") || 
+        new URLSearchParams(window.location.search).get("project") ||
         window.location.pathname.split("/").pop().replace(".html", "");
-    
+
     const pageData = pages[pageKey];
     if (!pageData) {
         console.warn(`No page data fround for key: ${pageKey}`);
@@ -42,17 +42,16 @@ document.addEventListener("DOMContentLoaded", () => {
                         <span class="meta-value">${pageData.timeline}</span>
                     </div>
                 </div>
-                ${
-                    pageData.heroLink 
-                        ? `<a href="${pageData.heroLink}" target="_blank" class="page-btn">Visit website</a>`
-                        : ""
-                }
+                ${pageData.heroLink
+                ? `<a href="${pageData.heroLink}" target="_blank" class="page-btn">Visit website</a>`
+                : ""
+            }
             </div>
             <div class="hero-right">
                 <img 
                     class="logo" 
                     src="${pageData.logo}"
-                    alt="${pageData.logoAlt || pageData.title.replace(/<br>/g, ' ' ) + 'logo'}"
+                    alt="${pageData.logoAlt || pageData.title.replace(/<br>/g, ' ') + 'logo'}"
                 />
             </div>
         `;
@@ -65,11 +64,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Container for sections
     const pageBody = document.querySelector(".page-body .container");
-    
+
     // Build the content sections video, image, heading/text
     pageData.sections.forEach((section) => {
         const sectionEl = document.createElement("section");
-        sectionEl.classList.add("page-section"); 
+        sectionEl.classList.add("page-section");
 
         if (section.type === "video") {
             const video = document.createElement("video");
@@ -79,8 +78,8 @@ document.addEventListener("DOMContentLoaded", () => {
             video.autoplay = true;
             video.loop = true;
             video.playsInline = true;
-            video.classList.add("section-video"); 
-            
+            video.classList.add("section-video");
+
             // Accessibility for video
             if (section.alt) video.setAttribute("aria-label", section.alt);
 
@@ -92,6 +91,11 @@ document.addEventListener("DOMContentLoaded", () => {
             img.src = section.src;
             img.alt = section.alt || section.heading || "Project image";
             img.classList.add("section-image");
+
+            if (section.className) {
+                img.classList.add(section.className);
+            }
+
             sectionEl.appendChild(img);
         }
 
@@ -188,7 +192,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const footerColor = document.querySelector(".project-footer");
     if (footerColor) footerColor.style.backgroundColor = pageData.backgroundColor;
-    
+
     // Intersection Observer for Tab
     const tabAnimation = new IntersectionObserver(
         (entries) => {
@@ -210,11 +214,11 @@ document.addEventListener("DOMContentLoaded", () => {
         (entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                entry.target.classList.add("show");
-                textAnimation.unobserve(entry.target);
+                    entry.target.classList.add("show");
+                    textAnimation.unobserve(entry.target);
                 }
             });
-        }, 
+        },
         { threshold: 0.5 }
     );
     document.querySelectorAll(".page-title, .page-desc, .page-btn, .project-meta").forEach(el => {
