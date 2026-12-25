@@ -216,6 +216,98 @@
   border-radius: 15px;
 }
 
+.before-after-slider {
+  position: relative;
+  width: 75%;
+  margin: 0 auto;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 15px;
+  background-color: #1e1e1e;
+  filter: drop-shadow(0 4px 16px rgba(30, 30, 30, 0.3));
+}
+
+.before-after-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  margin: 0 !important;
+}
+
+.before-image {
+  padding: 15px;
+  z-index: 1;
+}
+
+.after-image {
+  padding: 15px;
+  z-index: 2;
+}
+
+.before-after-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: white;
+  z-index: 3;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.before-after-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 50%;
+  background: white;
+  color: #222;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.before-after-input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0 !important;
+  opacity: 0;
+  cursor: ew-resize;
+  z-index: 4;
+}
+
+.before-after-label {
+  position: absolute;
+  top: 16px;
+  z-index: 3;
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.before-label {
+  left: 16px;
+}
+
+.after-label {
+  right: 16px;
+}
+
 .section-heading {
   font-family: "Urbanist";
   font-weight: 600;

@@ -7,7 +7,7 @@ export const projects = [
     skills: ["Product Design", "User Research", "UX/UI", "Design Systems"],
     desc: "Improving recipe discovery and meal planning management.",
     topImg: "/images/pocketchef-1.webp",
-    bottomImg: "/images/pocketchef-2.webp",
+    bottomImg: "/images/pocketchef-2.gif",
     reverse: false,
     page: "pocketchef.html"
   },
@@ -18,7 +18,7 @@ export const projects = [
     category: "Project",
     skills: ["Product Design", "UX/UI", "Dashboard Design", "Data Visualization"],
     desc: "Translating user data into actionable wellness insights.",
-    topImg: "/images/navi-top.webp",
+    topImg: "/images/navi-top.gif",
     bottomImg: "/images/navi-bottom.webp",
     reverse: false,
     page: "navimental.html"
@@ -31,7 +31,7 @@ export const projects = [
     skills: ["Product Design", "UX/UI", "AI", "Branding", "Web Development"],
     desc: "Building an AI-powered conversational product discovery experience.",
     topImg: "/images/chatbot-1.webp",
-    bottomImg: "/images/chatbot-2.webp",
+    bottomImg: "/images/chatbot-2.gif",
     reverse: false,
     page: "via.html"
   },
@@ -42,7 +42,7 @@ export const projects = [
     category: "Project",
     skills: ["Product Design", "User Research", "UX/UI", "Full-Stack Development"],
     desc: "Supporting multilingual learning through accessible educator communication workflows.",
-    topImg: "/images/esol-top.webp",
+    topImg: "/images/esol-top.gif",
     bottomImg: "/images/esol-bottom.webp",
     reverse: false,
     page: "esol.html"
@@ -55,7 +55,7 @@ export const projects = [
     skills: ["Product Design", "UX/UI", "Branding"],
     desc: "Streamlining financial tracking and budgeting through mobile-first design.",
     topImg: "/images/canopy-1.webp",
-    bottomImg: "/images/canopy-2.webp",
+    bottomImg: "/images/canopy-2.gif",
     reverse: false,
     page: "canopy.html"
   },

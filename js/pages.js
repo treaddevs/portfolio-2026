@@ -72,15 +72,6 @@ export const pages = {
                 text: "One of the primary challenges was balancing feature depth with usability. Because the platform combined recipe discovery, meal planning, grocery management, and AI-assisted recommendations, the experience risked becoming overly complex. The design process focused heavily on simplifying navigation, reducing cognitive load, and maintaining clarity across interconnected workflows."
             },
             {
-                heading: "Wireframing & Information Architecture",
-                text: "Early wireframes focused on organizing PocketChef's interconnected workflows into a structure that felt approachable rather than overwhelming. Because the product combined recipe discovery, meal planning, grocery management, and AI-assisted recommendations, I explored multiple navigation patterns, screen hierarchies, and task flows to determine how users could move efficiently between planning, shopping, and cooking activities. These low-fidelity concepts helped validate feature organization and identify opportunities to reduce friction before investing in high-fidelity design."
-            },
-            {
-                type: "image",
-                src: "/images/pocketchef-wireframes.webp",
-                alt: "Initial versions of PocketChef UI screens for: logo screen, recipes, recipe details, nutrition, imports, cookbooks, AI-generated meal plans, diet plans, filter by ingredients, and grocery list"
-            },
-            {
                 heading: "Interactive Components",
                 text: "As the product evolved, I focused on creating reusable interface patterns in Figma that could scale across the experience. Interactive components such as recipe cards, dietary filters, navigation states, grocery checklist items, planner modules, and onboarding selections were designed as reusable building blocks rather than one-off screens. This approach improved consistency, accelerated iteration, and helped establish a foundation for a scalable design system that could support future product growth."
             },
@@ -95,18 +86,22 @@ export const pages = {
                 text: `The onboarding experience personalizes recommendations through dietary preferences, allergies, and cooking skill level to tailor recipe discovery from the start. Discovery focuses on intention-based browsing through filters like Fast, Easy, Healthy, and Stocked, helping users quickly find contextually relevant meals. Ingredient-based search and recipe imports further simplify discovery by centralizing recipes typically scattered across websites, screenshots, and social media.`,
             },
             {
-                type: "image",
-                src: "/images/pocketchef-app-setup.webp",
-                alt: "PocketChef setup with user preferences, discovery feed, filter by ingredients, and import screens"
+                type: "before-after-image-slider",
+                beforeSrc: "/images/pocketchef-app-setup-wireframe.webp",
+                afterSrc: "/images/pocketchef-app-setup.webp",
+                beforeAlt: "Original design",
+                afterAlt: "Redesigned interface",
             },
             {
                 heading: `Recipes & Meal Planning`,
                 text: `PocketChef centers around recipe saving, personalized cookbooks, meal planning, and guided cooking workflows. Recipe pages include ingredient lists, nutrition information, and adjustable serving sizes, while guided cooking mode improves readability through larger text, timers, and read-aloud instructions. The Meal Planner provides a visual weekly overview for organizing breakfast, lunch, and dinner, while the Grocery List automatically compiles ingredients into categorized, checkable shopping lists to streamline planning and execution.`,
             },
             {
-                type: "image",
-                src: "/images/pocketchef-app-features.webp",
-                alt: "PocketChef core features including Recipes with a description, nutrition information, step-by-step instructions and guided mode, and Meal Planner and Grocery List features"
+                type: "before-after-image-slider",
+                beforeSrc: "/images/pocketchef-app-features-wireframe.webp",
+                afterSrc: "/images/pocketchef-app-features.webp",
+                beforeAlt: "Original design",
+                afterAlt: "Redesigned interface",
             },
             {
                 heading: "Design System",

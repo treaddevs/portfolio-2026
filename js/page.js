@@ -173,6 +173,67 @@ document.addEventListener("DOMContentLoaded", () => {
             sectionEl.appendChild(carousel);
         }
 
+        if (section.type === "before-after-image-slider") {
+            const slider = document.createElement("div");
+            slider.classList.add("before-after-slider");
+
+            const beforeImg = document.createElement("img");
+            beforeImg.classList.add("before-after-image", "before-image");
+            beforeImg.src = section.beforeSrc;
+            beforeImg.alt = section.beforeAlt || "Before image";
+
+            const afterImg = document.createElement("img");
+            afterImg.classList.add("before-after-image", "after-image");
+            afterImg.src = section.afterSrc;
+            afterImg.alt = section.afterAlt || "After image";
+
+            const beforeLabel = document.createElement("span");
+            beforeLabel.classList.add("before-after-label", "before-label");
+            beforeLabel.textContent = section.beforeLabel || "Wireframe";
+
+            const afterLabel = document.createElement("span");
+            afterLabel.classList.add("before-after-label", "after-label");
+            afterLabel.textContent = section.afterLabel || "High-fidelity";
+
+            const divider = document.createElement("div");
+            divider.classList.add("before-after-divider");
+
+            divider.innerHTML = `
+        <div class="before-after-handle">
+            <span>‹</span>
+            <span>›</span>
+        </div>
+    `;
+
+            const input = document.createElement("input");
+            input.type = "range";
+            input.classList.add("before-after-input");
+            input.min = 0;
+            input.max = 100;
+            input.value = 50;
+            input.setAttribute("aria-label", "Compare before and after images");
+
+            input.addEventListener("input", () => {
+                const value = input.value;
+                afterImg.style.clipPath = `inset(0 0 0 ${value}%)`;
+                divider.style.left = `${value}%`;
+            });
+
+            // Set initial position
+            afterImg.style.clipPath = "inset(0 0 0 50%)";
+
+            slider.append(
+                beforeImg,
+                afterImg,
+                beforeLabel,
+                afterLabel,
+                divider,
+                input
+            );
+
+            sectionEl.appendChild(slider);
+        }
+
         if (section.heading) {
             const heading = document.createElement("h2");
             heading.innerHTML = section.heading;
