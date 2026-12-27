@@ -87,7 +87,7 @@ export const pages = {
             },
             {
                 type: "before-after-image-slider",
-                beforeSrc: "/images/pocketchef-app-setup-wireframe.webp",
+                beforeSrc: "/images/pocketchef-app-setup-wireframes.webp",
                 afterSrc: "/images/pocketchef-app-setup.webp",
                 beforeAlt: "Original design",
                 afterAlt: "Redesigned interface",
@@ -98,7 +98,7 @@ export const pages = {
             },
             {
                 type: "before-after-image-slider",
-                beforeSrc: "/images/pocketchef-app-features-wireframe.webp",
+                beforeSrc: "/images/pocketchef-app-features-wireframes.webp",
                 afterSrc: "/images/pocketchef-app-features.webp",
                 beforeAlt: "Original design",
                 afterAlt: "Redesigned interface",

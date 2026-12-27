@@ -202,7 +202,7 @@
 }
 
 .pocketchef-ui-kit {
-  padding: 15px;
+  padding: 10px;
 }
 
 .carousel {
@@ -238,12 +238,12 @@
 }
 
 .before-image {
-  padding: 15px;
+  padding: 10px;
   z-index: 1;
 }
 
 .after-image {
-  padding: 15px;
+  padding: 10px;
   z-index: 2;
 }
 
