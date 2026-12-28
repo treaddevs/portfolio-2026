@@ -27,8 +27,8 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/pocketchef-storyboard.webp",
-                alt: "Storyboard of a user struggling to find recipes, plan meals, and cook efficiently"
+                src: "/images/pocketchef-user-journey.webp",
+                alt: "Recipe and meal planning user journey"
             },
             {
                 heading: "User Journey",
@@ -46,8 +46,8 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/pocketchef-user-journey.webp",
-                alt: "Recipe and meal planning user journey"
+                src: "/images/pocketchef-storyboard.webp",
+                alt: "Storyboard of a user struggling to find recipes, plan meals, and cook efficiently"
             },
             {
                 heading: "Survey Insights",
@@ -59,7 +59,7 @@ export const pages = {
                 alt: "PocketChef recipe & meal planning app survey insights"
             },
             {
-                heading: "Market Research",
+                heading: "Competitor Analysis",
                 text: `Market research revealed that existing recipe and meal planning apps often excelled in individual features but lacked a cohesive end-to-end experience. While AI capabilities were beginning to emerge, they were typically limited to basic recommendations with minimal personalization or transparency. Common pain points included fragmented workflows, overwhelming recipe libraries, and disconnected meal planning tools. These findings highlighted an opportunity to leverage AI to simplify recipe discovery, personalize meal planning, and unify grocery management within a single intuitive platform.`,
             },
             {
@@ -70,16 +70,6 @@ export const pages = {
             {
                 heading: "Design Challenges",
                 text: "One of the primary challenges was balancing feature depth with usability. Because the platform combined recipe discovery, meal planning, grocery management, and AI-assisted recommendations, the experience risked becoming overly complex. The design process focused heavily on simplifying navigation, reducing cognitive load, and maintaining clarity across interconnected workflows."
-            },
-            {
-                heading: "Interactive Components",
-                text: "As the product evolved, I focused on creating reusable interface patterns in Figma that could scale across the experience. Interactive components such as recipe cards, dietary filters, navigation states, grocery checklist items, planner modules, and onboarding selections were designed as reusable building blocks rather than one-off screens. This approach improved consistency, accelerated iteration, and helped establish a foundation for a scalable design system that could support future product growth."
-            },
-            {
-                type: "image",
-                src: "/images/pocketchef-ui-kit.gif",
-                alt: "PocketChef UI kit with reusable components including search bar, weekly meal plans, grocery list generation, nutrition information, and guided cooking step-through",
-                className: "pocketchef-ui-kit"
             },
             {
                 heading: `Onboarding & Discovery`,
@@ -102,6 +92,16 @@ export const pages = {
                 afterSrc: "/images/pocketchef-app-features.webp",
                 beforeAlt: "Original design",
                 afterAlt: "Redesigned interface",
+            },
+            {
+                heading: "Interactive Components",
+                text: "As the product evolved, I focused on creating reusable interface patterns in Figma that could scale across the experience. Interactive components such as recipe cards, dietary filters, navigation states, grocery checklist items, planner modules, and onboarding selections were designed as reusable building blocks rather than one-off screens. This approach improved consistency, accelerated iteration, and helped establish a foundation for a scalable design system that could support future product growth."
+            },
+            {
+                type: "image",
+                src: "/images/pocketchef-ui-kit.gif",
+                alt: "PocketChef UI kit with reusable components including search bar, weekly meal plans, grocery list generation, nutrition information, and guided cooking step-through",
+                className: "pocketchef-ui-kit"
             },
             {
                 heading: "Design System",
