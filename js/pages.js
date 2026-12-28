@@ -13,10 +13,6 @@ export const pages = {
         heroLink: "https://www.figma.com/proto/LuysxxgvINMgyiW4gxUMeo/Pocket-Chef---Recipe---Meal-Planning-App?node-id=243-3138&p=f&t=5rxyoYshYqfZrGcp-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
         sections: [
             {
-                heading: "Responsibilities",
-                text: "I was responsible for conducting user research through survey responses, defining UX strategy, and designing the end-to-end mobile application experience."
-            },
-            {
                 type: "video",
                 src: "/videos/pocketchef-demo.mp4",
                 alt: "Video of Figma presentation showing PocketChef App screens presented on iPhone 16 devices"
@@ -27,8 +23,17 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/pocketchef-user-journey.webp",
-                alt: "Recipe and meal planning user journey"
+                src: "/images/pocketchef-storyboard.webp",
+                alt: "Storyboard of a user struggling to find recipes, plan meals, and cook efficiently"
+            },
+            {
+                heading: "Survey Insights",
+                text: `Survey results showed that meal planning and recipe management were highly inconsistent across users. Most participants relied on general-purpose tools rather than dedicated cooking platforms, while common frustrations included long preparation times, missing ingredients, and disorganized recipe storage. Users responded most positively to ingredient-based recommendations, grocery list generation, and simplified meal planning tools. While there was cautious openness to AI assistance, users consistently prioritized clarity, speed, and convenience.`,
+            },
+            {
+                type: "image",
+                src: "/images/pocketchef-survey-insights.webp",
+                alt: "PocketChef recipe & meal planning app survey insights"
             },
             {
                 heading: "User Journey",
@@ -46,17 +51,8 @@ export const pages = {
             },
             {
                 type: "image",
-                src: "/images/pocketchef-storyboard.webp",
-                alt: "Storyboard of a user struggling to find recipes, plan meals, and cook efficiently"
-            },
-            {
-                heading: "Survey Insights",
-                text: `Survey results showed that meal planning and recipe management were highly inconsistent across users. Most participants relied on general-purpose tools rather than dedicated cooking platforms, while common frustrations included long preparation times, missing ingredients, and disorganized recipe storage. Users responded most positively to ingredient-based recommendations, grocery list generation, and simplified meal planning tools. While there was cautious openness to AI assistance, users consistently prioritized clarity, speed, and convenience.`,
-            },
-            {
-                type: "image",
-                src: "/images/pocketchef-survey-insights.webp",
-                alt: "PocketChef recipe & meal planning app survey insights"
+                src: "/images/pocketchef-user-journey.webp",
+                alt: "Recipe and meal planning user journey"
             },
             {
                 heading: "Competitor Analysis",
@@ -66,10 +62,6 @@ export const pages = {
                 type: "image",
                 src: "/images/pocketchef-market-research.webp",
                 alt: "Competitive analysis and market research of recipe & meal planning apps"
-            },
-            {
-                heading: "Design Challenges",
-                text: "One of the primary challenges was balancing feature depth with usability. Because the platform combined recipe discovery, meal planning, grocery management, and AI-assisted recommendations, the experience risked becoming overly complex. The design process focused heavily on simplifying navigation, reducing cognitive load, and maintaining clarity across interconnected workflows."
             },
             {
                 heading: `Onboarding & Discovery`,
